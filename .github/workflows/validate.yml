@@ -21,6 +21,12 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Cache npm downloads
+        uses: actions/cache@v6
+        with:
+          path: ~/.npm
+          key: npm-claude-code-2.1.358-${{ runner.os }}
+
       - name: Install Claude Code (pinned)
         run: npm install --global @anthropic-ai/claude-code@2.1.358
 
