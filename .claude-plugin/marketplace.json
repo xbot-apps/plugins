@@ -7,14 +7,8 @@
   "plugins": [
     {
       "name": "example-plugin",
-      "description": "Anthropic's example plugin, pinned to a reviewed commit",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/anthropics/claude-plugins-official.git",
-        "path": "plugins/example-plugin",
-        "ref": "main",
-        "sha": "c9308d8f85c0dd11919e9c9620743e5246980241"
-      }
+      "source": "./plugins/example-plugin",
+      "description": "Anthropic's example plugin, copied from anthropics/claude-plugins-official at commit c9308d8 (Apache-2.0)"
     }
   ]
 }
