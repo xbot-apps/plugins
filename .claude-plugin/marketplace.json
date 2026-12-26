@@ -9,6 +9,11 @@
       "name": "example-plugin",
       "source": "./plugins/example-plugin",
       "description": "Anthropic's example plugin, copied from anthropics/claude-plugins-official at commit c9308d8 (Apache-2.0)"
+    },
+    {
+      "name": "agent-skills",
+      "source": "./plugins/agent-skills",
+      "description": "Addy Osmani's agent-skills v0.6.21: lifecycle engineering skills and review personas, copied from addyosmani/agent-skills (MIT)"
     }
   ]
 }
