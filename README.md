@@ -13,7 +13,7 @@ claude plugin install example-plugin@xbot-plugins
 
 | Plugin | Description |
 | :- | :- |
-| `example-plugin` | Anthropic's example plugin, pinned to a reviewed commit of [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/example-plugin) |
+| `example-plugin` | Anthropic's example plugin, copied from [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/example-plugin) at commit `c9308d8`. Licensed under Apache-2.0; see its `LICENSE` |
 
 ## Adding a plugin
 
