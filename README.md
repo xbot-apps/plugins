@@ -1,6 +1,6 @@
 # xbot-plugins
 
-A private plugin marketplace for Claude Code.
+A plugin marketplace for Claude Code.
 
 ## Install
 
